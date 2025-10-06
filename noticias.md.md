@@ -1,4 +1,5 @@
 #  Noticias
+**[Inicio](./GameZone)** | **[Noticias](./noticias.md)** | **[Reseñas](./reseñas.md)** | **[Ofertas](./ofertas.md)** | **[Consolas](./consolas.md)** | **[Contacto](./contacto.md)**
 
 ## XBOX game pass sube sus precios
 Desde el 1 de octubre de 2025, Microsoft ha modificado su servicio Xbox Game Pass, con un aumento en el precio del plan Ultimate a 26,99 €, nuevas modalidades (Premium, Essential) y la inclusión de Fortnite Crew.
