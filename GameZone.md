@@ -6,7 +6,7 @@ _Tu tienda de videojuegos, consolas y accesorios_
 ---
 
 ## 🏷️ **Banner principal**
-![Oferta destacada](https://via.placeholder.com/1200x300?text=Gran+Oferta+-+Lanzamiento+Destacado)
+![Oferta destacada](https://i.ytimg.com/vi/TSi0iJYSQ24/maxresdefault.jpg)
 
 > 💥 **Oferta del día:**  
 > Reserva **EA Sports FC 26** y consigue contenido exclusivo.  
