@@ -45,8 +45,8 @@ _Tu tienda de videojuegos, consolas y accesorios_
 ## 🆕 **Novedades**
 |  |  |  |
 |--|--|--|
-|[](https://media.game.es/COVERV2/3D_L/232/232491.png)<br> **Metal Gear Solid Delta: Snake Eater Deluxe** (PS5) — **99,99€** |[](https://media.game.es/COVERV2/3D_L/232/232491.png) <br> **Monster Hunter Wilds - CIAB** (PC) — **64,99€** |  <br> **Mario Kart World** (Switch 2) — **89,99€** |
-|[](https://media.game.es/COVERV2/3D_L/232/232491.png) <br> **Battlefield 6 Phantom Edition** (Xbox) — **104,99€** |[](https://media.game.es/COVERV2/3D_L/232/232491.png)  <br> **Little Nightmares III** (PS5) — **39,99€** [](https://media.game.es/COVERV2/3D_L/232/232491.png)|  <br> **Death Stranding 2: On The Beach** (PS5) — **79,99€** |
+|[1](https://media.game.es/COVERV2/3D_L/232/232491.png)<br> **Metal Gear Solid Delta: Snake Eater Deluxe** (PS5) — **99,99€** |[2](https://media.game.es/COVERV2/3D_L/232/232491.png) <br> **Monster Hunter Wilds - CIAB** (PC) — **64,99€** | [3](https://media.game.es/COVERV2/3D_L/232/232491.png) <br> **Mario Kart World** (Switch 2) — **89,99€** |
+|[4](https://media.game.es/COVERV2/3D_L/232/232491.png) <br> **Battlefield 6 Phantom Edition** (Xbox) — **104,99€** |[5](https://media.game.es/COVERV2/3D_L/232/232491.png)  <br> **Little Nightmares III** (PS5) — **39,99€** [6](https://media.game.es/COVERV2/3D_L/232/232491.png)|  <br> **Death Stranding 2: On The Beach** (PS5) — **79,99€** |
 
 ---
 
