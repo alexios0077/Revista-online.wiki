@@ -9,7 +9,7 @@ _Tu tienda de videojuegos, consolas y accesorios_
 ![Oferta destacada](https://via.placeholder.com/1200x300?text=Gran+Oferta+-+Lanzamiento+Destacado)
 
 > 💥 **Oferta del día:**  
-> Reserva **Episodio Final** y consigue contenido exclusivo.  
+> Reserva **EA Sports FC 26** y consigue contenido exclusivo.  
 > ¡Stock limitado!
 
 ---
@@ -36,9 +36,9 @@ _Tu tienda de videojuegos, consolas y accesorios_
 
 | Producto | Plataforma | Precio | Comprar |
 |-----------|-------------|--------|----------|
-| ![Juego 1](https://via.placeholder.com/160x220?text=Juego+1) <br> **Episodio Final — Ed. Estándar** | PS5 | ~~69,99€~~ **34,99€** | 🛒 [Añadir al carrito](#) |
-| ![Juego 2](https://via.placeholder.com/160x220?text=Juego+2) <br> **Carreras Xtreme — Deluxe** | Xbox | **49,99€** | 🛒 [Añadir al carrito](#) |
-| ![Juego 3](https://via.placeholder.com/160x220?text=Juego+3) <br> **Aventura Pixel** | Switch | **29,99€** | 🛒 [Añadir al carrito](#) |
+| ![Juego 1](https://via.placeholder.com/160x220?text=Juego+1) <br> **EA Sports FC 26 — Ed. Estándar** | PS5 | ~~69,99€~~ **34,99€** | 🛒 [Añadir al carrito](#) |
+| ![Juego 2](https://via.placeholder.com/160x220?text=Juego+2) <br> **Borderlands 4 — Deluxe** | Xbox | **49,99€** | 🛒 [Añadir al carrito](#) |
+| ![Juego 3](https://via.placeholder.com/160x220?text=Juego+3) <br> **[Cyberpunk 2077: Ultimate Edition** | Switch 2 | **69,99€** | 🛒 [Añadir al carrito](#) |
 
 ---
 
