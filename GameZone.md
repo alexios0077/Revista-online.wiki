@@ -1,4 +1,4 @@
-# 🎮 **MiGameStore**
+# 🎮 **GameZone**
 _Tu tienda de videojuegos, consolas y accesorios_
 
 **Inicio** | **Ofertas** | **Consolas** | **PC** | **Accesorios** | **Preorders** | **🔍 Buscar**
