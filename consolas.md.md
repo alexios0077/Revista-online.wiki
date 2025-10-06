@@ -18,7 +18,7 @@ Algunos rumores apuntaban a que Microsoft podría abandonar el desarrollo de nue
 Han confirmado que siguen invirtiendo en hardware de nueva generación, aunque todavía no hay detalles concretos ni fecha.
 Mientras tanto, el enfoque principal de Xbox sigue siendo su ecosistema digital: Game Pass, la nube y la integración con PC.
 
-## 🎮 Portátiles e híbridas: la nueva ola
+## 🎮 Portátiles e híbridas: la nueva ola
 El mercado portátil está en plena ebullición.
 ROG Xbox Ally, creada por ASUS en colaboración con Microsoft, mezcla lo mejor del PC y las consolas.
 Tiene pantalla de 7 pulgadas a 120 Hz, procesadores Ryzen Z2 o Z2 Extreme y un “modo consola” que arranca directamente en entorno Xbox.
