@@ -46,7 +46,7 @@ _Tu tienda de videojuegos, consolas y accesorios_
 
 | | | |
 |--|--|--|
-| ![N1](https://via.placeholder.com/200x250?text=Novedad+1) <br> **Battle Realm** (PS5) — **59,99€** | ![N2](https://via.placeholder.com/200x250?text=Novedad+2) <br> **City Builder 2049** (PC) — **39,99€** | ![N3](https://via.placeholder.com/200x250?text=Novedad+3) <br> **RPG Legends** (Switch) — **49,99€** |
+| ![N1](https://media.game.es/COVERV2/3D_L/232/232491.png/200x250?text=Novedad+1) <br> **Metal Gear Solid Delta: Snake Eater Deluxe** (PS5) — **99,99€** | ![N2](https://via.placeholder.com/200x250?text=Novedad+2) <br> **City Builder 2049** (PC) — **39,99€** | ![N3](https://via.placeholder.com/200x250?text=Novedad+3) <br> **RPG Legends** (Switch) — **49,99€** |
 | ![N4](https://via.placeholder.com/200x250?text=Novedad+4) <br> **Shooter Pro** (Xbox) — **69,99€** | ![N5](https://via.placeholder.com/200x250?text=Novedad+5) <br> **Puzzle World** (PC) — **19,99€** | ![N6](https://via.placeholder.com/200x250?text=Novedad+6) <br> **Sim Manager** (PS5) — **44,99€** |
 
 ---
