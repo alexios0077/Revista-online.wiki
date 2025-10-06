@@ -1,7 +1,7 @@
 # 🎮 **GameZone**
 _Tu tienda de videojuegos, consolas y accesorios_
 
-**Inicio** | **Ofertas** | **Consolas** | **PC** | **Accesorios** | **Preorders** | **🔍 Buscar**
+**[Inicio](./index.md)** | **[Noticias](./noticias.md)** | **[Análisis](./analisis.md)** | **[Ofertas](./ofertas.md)** | **[Consolas](./consolas.md)** | **[Contacto](./contacto.md)**
 
 ---
 
