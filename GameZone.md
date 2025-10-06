@@ -36,7 +36,7 @@ _Tu tienda de videojuegos, consolas y accesorios_
 
 | Producto | Plataforma | Precio | Comprar |
 |-----------|-------------|--------|----------|
-| ![Juego 1](https://via.placeholder.com/160x220?text=Juego+1) <br> **EA Sports FC 26 — Ed. Estándar** | PS5 | ~~69,99€~~ **34,99€** | 🛒 [Añadir al carrito](#) |
+| ![Juego 1](https://media.game.es/COVERV2/3D_L/248/248614.png?text=Juego+1) <br> **EA Sports FC 26 — Ed. Estándar** | PS5 | ~~69,99€~~ **34,99€** | 🛒 [Añadir al carrito](#) |
 | ![Juego 2](https://via.placeholder.com/160x220?text=Juego+2) <br> **Borderlands 4 — Deluxe** | Xbox |~~69,99€~~ **39,99€** | 🛒 [Añadir al carrito](#) |
 | ![Juego 3](https://via.placeholder.com/160x220?text=Juego+3) <br> **[Cyberpunk 2077: Ultimate Edition** | Switch 2 |~~69,99€~~ **49,99€** | 🛒 [Añadir al carrito](#) |
 
