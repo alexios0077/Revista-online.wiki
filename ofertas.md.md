@@ -1,4 +1,5 @@
 ## Ofertas
+**[Inicio](./GameZone)** | **[Noticias](./noticias.md)** | **[Reseñas](./reseñas.md)** | **[Ofertas](./ofertas.md)** | **[Consolas](./consolas.md)** | **[Contacto](./contacto.md)**
 
 -EA SPORTS FC 26: 69,90 €
 
