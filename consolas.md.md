@@ -1,4 +1,5 @@
 # Consolas
+**[Inicio](./GameZone)** | **[Noticias](./noticias.md)** | **[Reseñas](./reseñas.md)** | **[Ofertas](./ofertas.md)** | **[Consolas](./consolas.md)** | **[Contacto](./contacto.md)**
 
 ## 🎮 Nintendo Switch 2
 La nueva generación de Nintendo se lanzó el 5 de junio de 2025 y mantiene el formato híbrido (portátil y de sobremesa), pero con una gran mejora tecnológica. Cuenta con pantalla de 7,9 pulgadas, frecuencia de 120 Hz y salida 4K cuando está acoplada.
