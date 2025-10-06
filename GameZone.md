@@ -62,13 +62,13 @@ _Tu tienda de videojuegos, consolas y accesorios_
 
 > Próximos lanzamientos — ¡reserva ahora y recibe contenido extra!
 
-- **Episodio Final — Edición Coleccionista**  
-  🗓️ *Lanzamiento:* 14 Nov 2025  
-  💰 **89,99€**  
+- **Ghost of Yotei**  
+  🗓️ *Lanzamiento:* 3 de Octubre 2025  
+  💰 **79,99€**  
   🔗 [Reservar ya](#)
 
-- **Galactic Odyssey**  
-  🗓️ *Lanzamiento:* 2 Dic 2025  
+- **DonkeyKong Bananza**  
+  🗓️ *Lanzamiento:* 17 de Julio 2025  
   💰 **69,99€**  
   🔗 [Reservar ya](#)
 
@@ -85,8 +85,8 @@ _Tu tienda de videojuegos, consolas y accesorios_
 ## 📞 **Contacto y redes**
 
 **MiGameStore S.L.**  
-📍 Av. Ejemplo 123, Madrid  
-📧 soporte@migamestore.es  
+📍 Av. Calle Veza 36, Madrid  
+📧 soporte@gamezone.es  
 ☎️ 900 123 456  
 
 **Síguenos:**  
