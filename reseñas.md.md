@@ -13,7 +13,7 @@ _La opinión más completa sobre los títulos del momento_
 ---
 
 ## 🐉 **Elden Ring: Shadow of the Erdtree (PS5 / PC / Xbox)**
-![Elden Ring DLC](https://upload.wikimedia.org/wikipedia/en/3/3a/Elden_Ring_-_Shadow_of_the_Erdtree_cover_art.jpg)
+![Elden Ring DLC](https://assetsio.gnwcdn.com/ss_c97bcad291f4f45d4be4594f34bd78921d961099.1920x1080.jpg?width=690&quality=85&format=jpg&dpr=3&auto=webp)
 
 **Desarrolladora:** FromSoftware  
 **Género:** RPG de acción  
@@ -38,7 +38,7 @@ Una obra maestra. Es más que una expansión: es un nuevo estándar para los RPG
 ---
 
 ## 🕹️ **Starfield (PC / Xbox Series X|S)**
-![Starfield](https://upload.wikimedia.org/wikipedia/en/6/6d/Starfield_cover_art.jpg)
+![Starfield](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1716740/header.jpg?t=1749757928)
 
 **Desarrolladora:** Bethesda Game Studios  
 **Género:** RPG / Exploración espacial  
@@ -64,7 +64,7 @@ El sueño espacial de Bethesda se hace realidad. Imperfecto, sí, pero imposible
 ---
 
 ## 🧛 **Resident Evil 4 Remake (PS5 / PC / Xbox)**
-![RE4 Remake](https://upload.wikimedia.org/wikipedia/en/5/5d/Resident_Evil_4_remake_cover_art.jpg)
+![RE4 Remake](https://img2.rtve.es/n/2432794)
 
 **Desarrolladora:** Capcom  
 **Género:** Survival Horror / Acción  
@@ -89,7 +89,7 @@ Una clase magistral de cómo hacer un remake. Nostalgia y modernidad en perfecta
 ---
 
 ## 🦇 **Batman: Arkham Shadows (Meta Quest 3)**
-![Arkham Shadows](https://upload.wikimedia.org/wikipedia/en/f/fb/Batman_Arkham_Shadows_cover_art.jpg)
+![Arkham Shadows](https://media.vandal.net/m/9-2025/5/20259511264726_1.jpg)
 
 **Desarrolladora:** Camouflaj / Oculus Studios  
 **Género:** Acción / VR  
@@ -115,7 +115,7 @@ Una experiencia VR imprescindible. No sustituye a los Arkham clásicos, pero ofr
 ---
 
 ## 💎 **Juego recomendado del mes**
-![Recomendado](https://upload.wikimedia.org/wikipedia/en/3/3a/Elden_Ring_-_Shadow_of_the_Erdtree_cover_art.jpg)
+![Recomendado](https://gaming-cdn.com/images/products/13652/orig/elden-ring-shadow-of-the-erdtree-pc-juego-steam-europe-cover.jpg?v=1718975158)
 
 > 🔥 **Nuestro recomendado:** *Elden Ring: Shadow of the Erdtree*  
 > Una expansión que trasciende su propio juego base y se convierte en una obra de culto.  
