@@ -54,12 +54,12 @@ _Tu tienda de videojuegos, consolas y accesorios_
 > Próximos lanzamientos — ¡reserva ahora y recibe contenido extra!
 
 - **Ghost of Yotei**  
-  🗓️ *Lanzamiento:* 3 de Octubre 2025  
+  🗓️ *Lanzamiento:* 3 de Noviembre 2025  
   💰 **79,99€**  
   🔗 [Reservar ya](#)
 
 - **DonkeyKong Bananza**  
-  🗓️ *Lanzamiento:* 17 de Julio 2025  
+  🗓️ *Lanzamiento:* 17 de noviembre 2025  
   💰 **69,99€**  
   🔗 [Reservar ya](#)
 
