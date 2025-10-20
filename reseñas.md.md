@@ -5,7 +5,7 @@ _La opinión más completa sobre los títulos del momento_
 
 ---
 
-![[Banner Reseñas](https://todasgamers.com/wp-content/uploads/2018/06/banner_libroblanco.png)
+![Banner Reseñas](https://todasgamers.com/wp-content/uploads/2018/06/banner_libroblanco.png)
 
 > 🏆 *Última actualización: Octubre 2025*  
 > Las reviews más recientes de los títulos que están marcando el año gamer.
