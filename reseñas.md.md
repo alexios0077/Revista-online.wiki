@@ -127,7 +127,7 @@ Una experiencia VR imprescindible. No sustituye a los Arkham clásicos, pero ofr
 
 > Si eres desarrollador indie, prensa o relaciones públicas y quieres que reseñemos tu juego, envíanos la información a:
 
-📧 **contacto@revistagame.es**  
+📧 **contacto@gamezone.es**  
 📅 *Revisamos propuestas cada semana.*
 
 ---
