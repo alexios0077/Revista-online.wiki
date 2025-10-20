@@ -5,7 +5,7 @@ _La opinión más completa sobre los títulos del momento_
 
 ---
 
-![Banner Reseñas](https://www.google.com/url?sa=i&url=https%3A%2F%2Ftodasgamers.com%2F2018%2F06%2F14%2Fpresentacion-del-libro-blanco-del-videojuego-en-la-comunidad-valenciana%2F&psig=AOvVaw1vag9ljIh98U_6rn3mteKT&ust=1761040884651000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCKjB5tjCspADFQAAAAAdAAAAABAE)
+![[Banner Reseñas](https://www.google.com/url?sa=i&url=https%3A%2F%2Ftodasgamers.com%2F2018%2F06%2F14%2Fpresentacion-del-libro-blanco-del-videojuego-en-la-comunidad-valenciana%2F&psig=AOvVaw1vag9ljIh98U_6rn3mteKT&ust=1761040884651000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCKjB5tjCspADFQAAAAAdAAAAABAE)]()
 
 > 🏆 *Última actualización: Octubre 2025*  
 > Las reviews más recientes de los títulos que están marcando el año gamer.
