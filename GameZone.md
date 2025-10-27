@@ -5,7 +5,7 @@ _Tu tienda de videojuegos, consolas y accesorios_
 
 ---
 
-## 🏷️ **Banner principal**
+
 ![Oferta destacada](https://i.ytimg.com/vi/TSi0iJYSQ24/maxresdefault.jpg)
 
 > 💥 **Oferta del día:**  
