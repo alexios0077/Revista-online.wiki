@@ -1,5 +1,5 @@
 ## CONTACTO Y REDES
-**[Inicio](./GameZone)** | **[Noticias](./noticias.md)** | **[Reseñas](./reseñas.md)** | **[Ofertas](./ofertas.md)** | **[Consolas](./consolas.md)** | **[Contacto](./contacto.md)**
+**[🏠 Inicio](./GameZone)** | **[📰 Noticias](./noticias.md)** | **[🧠 Reseñas](./reseñas.md)** | **[💸 Ofertas](./ofertas.md)** | **[🕹️ Consolas](./consolas.md)** | **[📞 Contacto](./contacto.md)**
 
 GAMEZONE
 
