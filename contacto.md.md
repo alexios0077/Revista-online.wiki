@@ -11,3 +11,8 @@
 
 Síguenos:
 🐦 [Twitter](https://github.com/alexios0077/Revista-online/wiki/contacto.md#) · 📸 [Instagram](https://github.com/alexios0077/Revista-online/wiki/contacto.md#) · 👍 [Facebook](https://github.com/alexios0077/Revista-online/wiki/contacto.md#)
+
+---
+
+**[⬅️ Volver al inicio](./GameZone)**  
+© 2025 **Revista GameZone** — Todos los derechos reservados.
