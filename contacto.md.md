@@ -1,4 +1,4 @@
-## CONTACTO Y REDES
+# 📞 Contacto y redes
 **[🏠 Inicio](./GameZone)** | **[📰 Noticias](./noticias.md)** | **[🧠 Reseñas](./reseñas.md)** | **[💸 Ofertas](./ofertas.md)** | **[🕹️ Consolas](./consolas.md)** | **[📞 Contacto](./contacto.md)**
 
 ---
