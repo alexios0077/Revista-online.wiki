@@ -1,5 +1,6 @@
 # 📞 Contacto y redes
 _Contacta con nosotros si ves información faltante o si tienes alguna queja sobre nuestro contenido_
+
 **[🏠 Inicio](./GameZone)** | **[📰 Noticias](./noticias.md)** | **[🧠 Reseñas](./reseñas.md)** | **[💸 Ofertas](./ofertas.md)** | **[🕹️ Consolas](./consolas.md)** | **[📞 Contacto](./contacto.md)**
 
 ---
