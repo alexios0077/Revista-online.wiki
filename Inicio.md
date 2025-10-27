@@ -6,7 +6,7 @@
 ---
 ### En esta página web puedes encontrar todo tipo de ofertas y noticias actualizadas diariamente sobre videojuegos, consolas y empresas relacionadas con los videojuegos.
 
-<img src="https://cdn.hobbyconsolas.com/sites/navi.axelspringer.es/public/media/image/2024/09/ofertas-especial-otono-2024-game-4242165.jpg?tf=3840x" alt="Mi foto" width="500" height="400">
+<img src="https://cdn.hobbyconsolas.com/sites/navi.axelspringer.es/public/media/image/2024/09/ofertas-especial-otono-2024-game-4242165.jpg?tf=3840x" alt="Mi foto" width="700" height="500">
 
 
 
