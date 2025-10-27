@@ -30,7 +30,7 @@ _Disfruta de los mejores descuentos en videojuegos y consolas._
 | Minecraft                             | Nintendo Switch / PS4 / Xbox / PC| **19,00 €**  |
 | Nintendo Switch OLED                  | Hardware                         | **349,90 €** |
 | Code Vein                             | Xbox One / PS4 / PC              | **20,27 €**  |
-| Battlefield 6                         | Xbox Series X|S / PS5 / PC       | **68,99 €**  |
+| Battlefield 6                         | Xbox Series X/S / PS5 / PC       | **68,99 €**  |
 
 ---
 
