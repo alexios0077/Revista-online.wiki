@@ -1,6 +1,6 @@
 **[🏠 Inicio](./GameZone)** | **[📰 Noticias](./noticias.md)** | **[🧠 Reseñas](./reseñas.md)** | **[💸 Ofertas](./ofertas.md)** | **[🕹️ Consolas](./consolas.md)** | **[📞 Contacto](./contacto.md)**
-# *BIENVENIDO A GAMEZONE!*
-## **La mejor página sobre videojuegos**
+# *👋BIENVENIDO A GAMEZONE!*
+## **🌟La mejor página sobre videojuegos**
 
 ![Texto alternativo](https://i.pinimg.com/736x/40/e9/cf/40e9cf05909e97da99d93221e971ac4f.jpg)
 ---
@@ -17,5 +17,4 @@
 
 
 
-<p>
-### No puedes perderte nada de este mundillo!
+## 👀No puedes perderte nada de este mundillo!
