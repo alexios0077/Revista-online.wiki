@@ -6,7 +6,7 @@ _Tu tienda de videojuegos, consolas y accesorios_
 ---
 
 
-![Oferta destacada](https://i.ytimg.com/vi/TSi0iJYSQ24/maxresdefault.jpg)
+![Oferta destacada]<img width="700" height="600" alt="image" src="https://www.goodvinilos.com/110444/vinilo-de-pared-game-zone.jpg" />
 
 > 💥 **Oferta del día:**  
 > Reserva **EA Sports FC 26** y consigue contenido exclusivo.  
